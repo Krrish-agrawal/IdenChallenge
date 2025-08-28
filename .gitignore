@@ -1,11 +1,3 @@
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
 venv/
-ENV/
 .env
-session.json
-products.json
-.vscode/
-*.log
+
